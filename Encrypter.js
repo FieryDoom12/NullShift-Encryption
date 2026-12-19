@@ -35,7 +35,7 @@ for (var value of Input) {
         characterID += count;
 
         // this below mods the characters with basekey/key length so it doesn't pick over the limit
-        characterID = (((characterID % baseKey.length) + baseKey.length)) % baseKey.length;
+        characterID = ((characterID % baseKey.length) + baseKey.length) % baseKey.length;
         output.push(baseKey[characterID]);
     }
     // adds the output to arrayOutput

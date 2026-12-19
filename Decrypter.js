@@ -5,7 +5,7 @@ const { stringify } = require("querystring");
 console.clear();
 
 // input
-var Input = [["뵢","蔯","퐖","鲛"],["뵢","蔯","퐖","鲛","郈"]]; // input to dencrypt
+var Input = [[]]; // input to dencrypt
 var Key_Path = "key.txt"; // for loading
 
 // file setup
@@ -31,7 +31,7 @@ for (var value of Input) {
         characterID -= count;
 
         // this below mods the characters with basekey/key length so it doesn't pick over the limit
-        characterID = (((characterID % baseKey.length) + baseKey.length)) % baseKey.length;
+        characterID = ((characterID % baseKey.length) + baseKey.length) % baseKey.length;
         output = output.concat(String.fromCharCode(characterID));
     }
     // adds the output to arrayOutput
